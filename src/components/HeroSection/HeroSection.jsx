@@ -157,7 +157,7 @@ const HeroSection = () => {
 
           {/* Product image with float animation */}
           <motion.img
-            src="/public/blast20.webp"
+            src="/blast20.webp"  
             alt="Duravital Performance Formula"
             className="relative z-10 w-72 h-72 lg:w-[480px] lg:h-[480px] object-contain drop-shadow-2xl"
             animate={floatAnimation}
